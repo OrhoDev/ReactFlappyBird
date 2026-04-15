@@ -17,7 +17,7 @@ export default function App() {
 
   const [obstaclesLeft, setObstaclesLeft] = useState(screenWidth);
   const [obstaclesLeftTwo, setObstaclesLeftTwo] = useState(
-    screenWidth + screenWidth / 2 + 30
+    screenWidth + screenWidth / 2 + 33
   );
   const [obstacleNegHeight, setObstacleNegHeight] = useState(0);
   const [obstacleNegHeightTwo, setObstacleNegHeightTwo] = useState(0);
